@@ -11,7 +11,7 @@
 * object Lab2 {
 
 *   def main (args: Array[String])
- *  {
+*  {
 *     val sparkConf = new SparkConf().setAppName("Lab2").setMaster("local[*]")
 *     val sc=new SparkContext(sparkConf)
 *     val lines = List ("Hello world", "Hello Spark", "Welcome to Spark")
