@@ -1,4 +1,5 @@
-**1)**
+**1)** Please see the link to google drive for Lab 3, I was unable to push my code due to the size:
+* https://drive.google.com/open?id=0B2xp_7aavWDsa0FmMjIyYlJaQXM
 * Linear regression model for selected two parameters for chimpanzee’s daily movement, activities and interaction.
 * training Mean Squared Error = 67.99997866116915
 * test Mean Squared Error = 0.0
