@@ -1,5 +1,7 @@
 # **Lab 6**
+* Please see the link to google drive for Lab 6, I was unable to push my code due to the size: * https://drive.google.com/open?id=0B2xp_7aavWDsM3FzNjhUbVRjSXc
 *** 1.	Image Annotation**
+* Images of cat, horse and hippo were used for training.
 * **Decision Tree model output:**
 
 * 2.0 : (0,58.74439461883408);
