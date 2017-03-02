@@ -47,8 +47,9 @@
 * 1.0  0.0  0.0  
 
 * **Feature Extraction:**
+* ![](https://raw.githubusercontent.com/wiki/Gnkhakimova/CS5542-BigData_LabAssignments/2.jpg)
 
- 
+ Image Classification
 
 * **Android Application:**
 * Since I do not have any experience in Android application implementation I was unable to complete this task.
