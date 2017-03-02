@@ -4,6 +4,21 @@
 * test Mean Squared Error = 0.0
 
 * K-Means clustering for the clusters of the chimpanzee’s activities.
+* [0.0,0.0,0.0]
+* [6.1,6.1,6.1]
+* [9.2,9.2,9.2]
+* [0.1,0.1,0.1]
+* [0.2,0.2,0.2]
+* [5.0,5.0,5.0]
+* Within Set Sum of Squared Errors = 28.519999999999982
+* Clustering on training data: 
+* ([6.1,6.1,6.1],0)
+* ([9.2,9.2,9.2],0)
+* ([0.0,0.0,0.0],1)
+* ([0.1,0.1,0.1],1)
+* ([0.2,0.2,0.2],1)
+* ([5.0,5.0,5.0],0)
+
 
 **2)** Simple application to give the summary of a video by using Clarifai API. Using OpenImg Library to the key-frame images from the clarifai API.
 * **1.	Video Annotation:**
