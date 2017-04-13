@@ -17,7 +17,11 @@ https://drive.google.com/open?id=0B2xp_7aavWDscEszeGhrSkphelU
 ![](https://raw.githubusercontent.com/wiki/Gnkhakimova/CS5542-BigData_LabAssignments/55.png)
 ![](https://raw.githubusercontent.com/wiki/Gnkhakimova/CS5542-BigData_LabAssignments/lab11-10.png)
 ![](https://raw.githubusercontent.com/wiki/Gnkhakimova/CS5542-BigData_LabAssignments/66.png)
-![](https://raw.githubusercontent.com/wiki/Gnkhakimova/CS5542-BigData_LabAssignments/lab11-11.png)
+![](https://raw.githubusercontent.com/wiki/Gnkhakimova/CS5542-BigData_LabAssignments/lab11-11.png)  
+
+**2.** For this task I tried to develop web based questions and answering system, I was able to deploy heroku, however I was not able to implement the application.  
+![](https://raw.githubusercontent.com/wiki/Gnkhakimova/CS5542-BigData_LabAssignments/lab11-7.png)
+
 
  
   
