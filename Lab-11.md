@@ -1,4 +1,7 @@
-# Lab 11
+# Lab 11  
+  
+Please see google drive for the source code:  
+https://drive.google.com/open?id=0B2xp_7aavWDscEszeGhrSkphelU  
 
 **1. a.** For this task I tried to implement the application which describes sport game images which is related to our project using given Inception model. Result  was accurate; here is some examples of outputs that I got.     
 ![](https://raw.githubusercontent.com/wiki/Gnkhakimova/CS5542-BigData_LabAssignments/11.png)
